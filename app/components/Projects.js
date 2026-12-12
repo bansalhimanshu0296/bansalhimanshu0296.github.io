@@ -12,8 +12,8 @@ export default function Projects() {
         <div className="mt-10 grid gap-5 sm:grid-cols-2">
           {featured.map((p) => (
             <a key={p.title} href={p.link} target="_blank" rel="noreferrer" className="card group flex flex-col overflow-hidden transition hover:-translate-y-0.5 hover:shadow-lg dark:hover:border-zinc-700">
-              <div className="aspect-[16/9] overflow-hidden bg-zinc-100 dark:bg-zinc-800">
-                <img src={p.image} alt="" className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" />
+              <div className="aspect-[16/10] overflow-hidden bg-zinc-100 p-5 sm:p-6 dark:bg-zinc-800">
+                <img src={p.image} alt="" className="h-full w-full object-contain transition duration-500 group-hover:scale-[1.03]" />
               </div>
               <div className="flex flex-1 flex-col p-5">
                 <h3 className="flex items-center gap-1 font-semibold text-zinc-900 dark:text-zinc-50">

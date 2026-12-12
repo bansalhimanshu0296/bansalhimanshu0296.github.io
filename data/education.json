@@ -1,0 +1,26 @@
+[
+  {
+    "organization": "Indiana University Bloomington",
+    "logo": "/images/orgs/indiana-university.png",
+    "city": "Bloomington",
+    "state": "Indiana",
+    "country": "United States",
+    "level": "Master of Science",
+    "major": "Computer Science",
+    "start": "2021-08",
+    "end": "2023-05",
+    "cgpa": "3.9 / 4.0"
+  },
+  {
+    "organization": "Jaypee University of Information Technology",
+    "logo": "/images/orgs/jaypee-university-of-information-technology.png",
+    "city": "Waknaghat",
+    "state": "Himachal Pradesh",
+    "country": "India",
+    "level": "Bachelor of Technology",
+    "major": "Computer Science & Engineering",
+    "start": "2013-08",
+    "end": "2017-06",
+    "cgpa": "8.3 / 10.0"
+  }
+]

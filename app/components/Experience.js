@@ -1,17 +1,11 @@
-import React, { useEffect, useState } from 'react'
+import React from 'react'
 import {motion} from 'framer-motion';
 import ExperienceCard from './ExperienceCard';
-import { fetchExperience } from '../utils/fetchExperience';
+import { experience as experiences } from '../../lib/content';
 
 
 function Experience() {
 
-  const [experiences, setExperiences] = useState([])
-  useEffect(()=>{
-    fetchExperience().then(experiences=>{
-      setExperiences(experiences)
-    })
-  },[])
   return (
     <motion.div 
      initial={{
@@ -37,9 +31,9 @@ function Experience() {
               <span className="sr-only">Loading...</span>
             </div>
             )}
-            {experiences.length !==0 && experiences.map((experience)=>(
+            {experiences.length !==0 && experiences.map((experience, i)=>(
               <ExperienceCard 
-               key={experience._id}
+               key={i}
                experience={experience}
               />
             ))}

@@ -1,0 +1,162 @@
+[
+  {
+    "jobTitle": "Software Developer (Full-Stack Lead)",
+    "organization": "Trilogy NextGen",
+    "location": "Pittsburgh, PA",
+    "logo": "/images/orgs/trilogy-nextgen.jpg",
+    "start": "2024-11",
+    "end": null,
+    "technologies": ["Java", "Spring Boot", "React", "TypeScript", "AWS", "PostgreSQL", "SQL Server", "Rest API", "Jest", "Junit", "Webpack", "Git", "Jenkins", "Jira"],
+    "points": [
+      "Full-stack lead (Java/Spring Boot backend, React/TypeScript frontend), owning the whole system design across frontend, backend and AWS infrastructure and mentoring 10 engineers.",
+      "Architected secure transaction and fund-management workflows for First National Bank, integrated with third-party providers for compliant, scalable banking operations.",
+      "Integrated Plaid, Authorize.net, Alloy and Prove for fund management, payments and identity verification, production-ready within 6 weeks.",
+      "Resolved timeouts on the partner calls with retry mechanisms and circuit breakers.",
+      "Architected and built the Warehouse Intelligent Solution (WIS) on AWS (EC2, RDS, ALB, S3, CloudFront) for Etiwanda Logistics, covering 50,000+ open orders, inventory and fulfillment.",
+      "Worked out the WIS scope directly with the client from a broadly defined problem with no ready-made spec, and designed its PostgreSQL data model.",
+      "Designed and built a micro-frontend architecture (React, TypeScript, Webpack Module Federation) for the bank's workflows, translating Figma designs into UI.",
+      "Standardized React components into a shared library used by other teams: code duplication down 40%, test coverage up from 30% to 75%.",
+      "Developed REST APIs in Java and Spring Boot, defined their API contracts with the React front ends, and implemented OpenID Connect authentication.",
+      "Worked directly with First National Bank's business stakeholders on daily calls, gathering requirements and explaining technical tradeoffs.",
+      "Used Claude Code for AI-assisted code reviews and documentation; together with the bank and logistics delivery, sprint velocity rose from 40 to 90 story points.",
+      "Delivered 50+ production features with backend, QA, DevOps and product teams."
+    ]
+  },
+  {
+    "jobTitle": "Software Developer",
+    "organization": "Anagh Technologies Inc.",
+    "location": "Seattle, WA",
+    "logo": "/images/orgs/anagh-technologies.jpg",
+    "start": "2024-06",
+    "end": "2024-11",
+    "technologies": ["React", "TypeScript", "Spring Boot", "Java", "Rest API", "SQL", "Git"],
+    "points": [
+      "Built an automated end-to-end booking platform, designing the Spring Boot backend and ReactJS/TypeScript frontend, reducing manual effort by 30%.",
+      "Revamped authentication and login workflows, cutting login time by 60% and increasing user retention by 25%.",
+      "Optimized REST API and database query performance and ran load testing, reducing page load time by 30%."
+    ]
+  },
+  {
+    "jobTitle": "Student Intern",
+    "organization": "Indiana University Bloomington",
+    "location": "Bloomington, IN",
+    "logo": "/images/orgs/indiana-university-bloomington.png",
+    "start": "2023-07",
+    "end": "2024-07",
+    "technologies": ["JavaScript", "JSpsych", "HTML", "CSS", "Python"],
+    "points": [
+      "Sole developer of the judgment-of-recency memory experiment for Prof. Zoran Tiganj's Cognitive Science and AI Lab, used by 300+ study participants.",
+      "Built the lab's interactive web demo of the experiment, recording response time on every trial and updating accuracy and lag plots live.",
+      "Gathered requirements directly from the professor and turned study designs into interactive experiments.",
+      "Designed 2 interactive learning modules, increasing user engagement by 30%.",
+      "Developed a data pipeline capturing correctness, response time and interaction metrics; cleaned and analyzed the data in Python for the researchers.",
+      "Improved platform performance, cutting load times by 25%."
+    ]
+  },
+  {
+    "jobTitle": "Graduate Teaching Assistant - Applied Machine Learning",
+    "organization": "Indiana University Bloomington",
+    "location": "Bloomington, IN",
+    "logo": "/images/orgs/indiana-university-bloomington.png",
+    "start": "2023-01",
+    "end": "2023-05",
+    "technologies": ["Python", "Jupyter Notebook", "NumPy"],
+    "points": [
+      "Assisted Prof. Zoran Tiganj with a class of 120+ students.",
+      "Ran Python and Jupyter exercises and office hours, and helped students implement machine learning concepts.",
+      "Co-designed quizzes, exams and assignments, and graded them."
+    ]
+  },
+  {
+    "jobTitle": "Graduate Teaching Assistant - Data Mining",
+    "organization": "Indiana University Bloomington",
+    "location": "Bloomington, IN",
+    "logo": "/images/orgs/indiana-university-bloomington.png",
+    "start": "2023-01",
+    "end": "2023-05",
+    "technologies": ["Python", "Jupyter Notebook"],
+    "points": [
+      "Assisted Prof. Saúl A. Blanco Rodríguez with a class of 65+ students.",
+      "Troubleshot students' work in class and guided their data mining projects.",
+      "Graded assignments and exams."
+    ]
+  },
+  {
+    "jobTitle": "Graduate Teaching Assistant - Elements of AI",
+    "organization": "Indiana University Bloomington",
+    "location": "Bloomington, IN",
+    "logo": "/images/orgs/indiana-university-bloomington.png",
+    "start": "2022-08",
+    "end": "2022-12",
+    "technologies": ["Python"],
+    "points": [
+      "Assisted Prof. Zoran Tiganj with a class of 200+ students.",
+      "Helped students understand search, probabilistic models and other core AI concepts.",
+      "Graded assignments and exams."
+    ]
+  },
+  {
+    "jobTitle": "Graduate Teaching Assistant - Applied Algorithms",
+    "organization": "Indiana University Bloomington",
+    "location": "Bloomington, IN",
+    "logo": "/images/orgs/indiana-university-bloomington.png",
+    "start": "2022-08",
+    "end": "2022-12",
+    "technologies": ["Python", "Java"],
+    "points": [
+      "Assisted Prof. Saúl A. Blanco Rodríguez with a class of 120+ students.",
+      "Led algorithm design exercises in Python and Java.",
+      "Graded assignments and exams."
+    ]
+  },
+  {
+    "jobTitle": "Software Developer Intern",
+    "organization": "Acara Solutions Inc. (Client: Siemens)",
+    "location": "Princeton, NJ",
+    "logo": "/images/orgs/acara-solutions-inc.jpg",
+    "start": "2022-06",
+    "end": "2022-08",
+    "technologies": ["React", "NodeJs", "ElasticSearch", "D3.js", "JavaScript", "GitLab", "Git"],
+    "points": [
+      "Built real-time industrial monitoring for utilities, turbines and nuclear power plants, with live machine connection status and selectable timeframes, improving uptime by 40%.",
+      "Engineered a Network Graph UI using ReactJS, Node.js, Elasticsearch and D3.js, improving monitoring efficiency by 20%.",
+      "Developed React components for data visualization, achieving 25% faster data processing.",
+      "Cut deployment time by 20% by automating GitLab CI/CD pipelines with Infrastructure as Code scripts."
+    ]
+  },
+  {
+    "jobTitle": "Senior Software Engineer",
+    "organization": "Capgemini Engineering",
+    "location": "Gurugram, India",
+    "logo": "/images/orgs/capgemini.png",
+    "start": "2020-09",
+    "end": "2021-07",
+    "technologies": ["Spring Boot", "Java", "React", "JavaScript", "Rest API", "SQL", "Jenkins", "GitLab", "Maven", "Junit", "Jira"],
+    "points": [
+      "Built telecom network solutions (UI and REST APIs) for European telecom clients, working directly with client teams across time zones.",
+      "Designed and implemented the RTCC UI and backend APIs, cutting application load time from 8s to 6s.",
+      "Enhanced the MCAS framework for high-throughput, real-time network applications, increasing throughput by 20%.",
+      "Led and mentored a team of 5 developers, improving code reusability by 35% through standardized component architecture.",
+      "Built a centralized knowledge base, cutting new-developer onboarding from 4 weeks to 2 and lowering bugs by 15%.",
+      "Optimized CI/CD pipelines with Jenkins and GitLab, shortening release cycles from 5 days to 4.",
+      "Authored runbooks and led incident response for production outages, reducing mean time to recovery."
+    ]
+  },
+  {
+    "jobTitle": "Software Engineer",
+    "organization": "Capgemini Engineering",
+    "location": "Gurugram, India",
+    "logo": "/images/orgs/capgemini.png",
+    "start": "2017-12",
+    "end": "2020-09",
+    "technologies": ["Spring Boot", "Java", "React", "JavaScript", "BootStrap", "Rest API", "MySQL", "Maven", "Eclipse", "Git"],
+    "points": [
+      "Developed telecom Intelligent Network Services for 3 major European telecom clients using Spring Boot, REST APIs, ReactJS and JavaScript.",
+      "Delivered the Least Cost Routing service for Telenet, reducing customer support tickets from 20 to 5 per month.",
+      "Built UI and backend services for the Nokia SPS component.",
+      "Led platform upgrades and optimizations, reducing process execution time by 20% and system vulnerabilities by 40%.",
+      "Improved VM/container utilization, raising deployment efficiency by 15% and platform scalability by 20%.",
+      "Received the Rising Star award from the Nokia Business Unit (2018-19)."
+    ]
+  }
+]

@@ -1,16 +1,10 @@
-import React, { useEffect, useState } from 'react'
+import React from 'react'
 import {motion} from 'framer-motion';
-import { fetchEducation } from '../utils/fetchEducation';
+import { education as educations } from '../../lib/content';
 import EducationCard from './EducationCard';
 
 function Education() {
 
-  const [educations, setEducations] = useState([])
-  useEffect(()=>{
-    fetchEducation().then(educations=>{
-      setEducations(educations)
-    })
-  },[])
   return (
     <motion.div 
      initial={{
@@ -38,7 +32,7 @@ function Education() {
             )}
             {educations.length !==0 && educations.map((education)=>(
               <EducationCard 
-               key={education._id}
+               key={education.organization}
                education={education}
               />
             ))}

@@ -1,6 +1,6 @@
 import React from 'react'
 import {motion} from 'framer-motion'
-import { urlFor } from '../../sanity'
+import { formatMonth, iconFor } from '../../lib/content'
 
 function ExperienceCard({experience}) {
 
@@ -10,7 +10,7 @@ function ExperienceCard({experience}) {
      opacity-40 cursor-pointer transition-opacity duration-200 overflow-x-hidden overflow-y-scroll
      scrollbar-thin scrollbar-track-gray-400/20 scrollbar-thumb-[#F7AB0A]/80
      h-[71vh]'>
-        <motion.img src={urlFor(experience?.orgImage).url()}className='w-32 h-32 rounded-full xl:w-[175px]
+        <motion.img src={experience.logo}className='w-32 h-32 rounded-full xl:w-[175px]
          xl:h-[175px] object-cover object-center' alt=""
          initial={{
             y:-100,
@@ -29,13 +29,14 @@ function ExperienceCard({experience}) {
         <div className='px-0 md:px-10'>
             <h4 className='text-xl font-light'>{experience.jobTitle}</h4>
             <p className='font-bold text-lg mt-1'>{experience.organization}</p>
+            <p className='text-sm text-gray-400'>{experience.location}</p>
             <div className='flex space-x-2 my-2 flex-wrap'>
-                {experience.technologies.map((technology, id)=>(
-                    <img src={urlFor(technology.image).url()} className='h-10 w-10 rounded-full' key={id}/>
+                {experience.technologies.filter(iconFor).map((technology)=>(
+                    <img src={iconFor(technology)} alt={technology} title={technology} className='h-10 w-10 rounded-full object-contain' key={technology}/>
                 ))}
             </div>
             <p className='uppercase py-5 text-gray-300'>
-                {new Date(experience.dateStarted).toDateString()} - {experience.isCurrentlyWorkingHere ? <>Present</> : new Date(experience.dateEnded).toDateString()}
+                {formatMonth(experience.start)} - {formatMonth(experience.end)}
             </p>
             <ul className='list-disc space-y-4 ml-5 text-md'>
                 {experience.points.map((point, id)=>(

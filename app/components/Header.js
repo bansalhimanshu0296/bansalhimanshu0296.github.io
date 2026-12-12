@@ -1,16 +1,10 @@
-import React, { use, useEffect, useState } from 'react';
+import React from 'react';
 import { SocialIcon } from 'react-social-icons';
 import { motion } from 'framer-motion';
 import Link from "next/link";
-import { fetchSocials } from '../utils/fetchSocials';
+import { socials, profile } from '../../lib/content';
 
 function Header() {
-  const [socials, setSocials] = useState([])
-  useEffect(()=>{
-    fetchSocials().then((socials)=>{
-      setSocials(socials)
-    })
-  },[])
   return (
     <header className="sticky top-0 p-5 flex items-start justify-between max-w-7xl mx-auto z-20 xl:items-center ">
       <motion.div 
@@ -30,22 +24,15 @@ function Header() {
           duration: 1.5
         }}
       >
-        {socials.map((social)=>{
-            if(social.title !== "Discord" ){
-              return(<SocialIcon 
-               key={social._id}
-               url={social.url}
-               fgColor='gray'
-               bgColor='transparent'
-            />)}
-            // else{
-            //   return(<SocialIcon 
-            //     url={social.url}
-            //     key={social._id}
-            //     bgColor='gray'
-            //    />)
-            // }
-        })}
+        {socials.map((social)=>(
+            <SocialIcon
+             key={social.title}
+             url={social.url}
+             target="_blank"
+             fgColor='gray'
+             bgColor='transparent'
+            />
+        ))}
         
       </motion.div>
       <motion.div className="flex flex-row items-center text-gray-300 cursor-pointer"
@@ -63,7 +50,7 @@ function Header() {
         transition={{
           duration: 1.5
       }}>
-        <Link href="https://drive.google.com/file/d/1dn4MyyfFpXQGMbQX_UzGAmH044MtJWGH/view?usp=sharing" target="_blank">
+        <Link href={profile.resume} target="_blank">
           <p className="uppercase inline-flex text-sm text-gray-400">Resume</p>
         </Link>
         <SocialIcon network='email'

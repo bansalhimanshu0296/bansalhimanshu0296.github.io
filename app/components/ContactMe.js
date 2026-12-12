@@ -1,18 +1,12 @@
-import React, { useEffect, useState } from 'react'
+import React from 'react'
 import {PhoneIcon, MapPinIcon, EnvelopeIcon} from '@heroicons/react/24/solid'
 import { useForm } from "react-hook-form";
-import { fetchPageInfo } from '../utils/fetchPageInfo';
+import { profile } from '../../lib/content';
 
 function ContactMe() {
-  const [pageInfo, setPageInfo] = useState({})
   const { register, handleSubmit} = useForm();
-  useEffect(()=>{
-    fetchPageInfo().then((pageInfo)=>{
-        setPageInfo(pageInfo)
-    })
-  },[])
   const onSubmit = data => {
-    window.location.href = `mailto:${pageInfo.email}?subject=${data.subject}&body=Hi, My name is ${data.name}. ${data.message} (${data.email})`
+    window.location.href = `mailto:${profile.email}?subject=${encodeURIComponent(data.subject)}&body=${encodeURIComponent(`Hi, my name is ${data.name}. ${data.message} (${data.email})`)}`
   };
   return (
     <div className='h-screen flex relative flex-col text-center md:text-left md:flex-row
@@ -22,21 +16,21 @@ function ContactMe() {
         </h3>
         <div className='flex flex-col space-y-10 top-40 absolute w-[90%]'>
             <h4 className='text-4xl font-semibold text-center'>
-                I have just got what you need.{" "}
-                <span className='decoration-[#F7AB0A]/50 underline'>Lets Talk</span>
+                Have a role or a project in mind?{" "}
+                <span className='decoration-[#F7AB0A]/50 underline'>Let&apos;s talk</span>
             </h4>
             <div className='space-y-10'>
                 <div className='flex items-center space-x-5 justify-center'>
                     <PhoneIcon className='text-[#F7AB0A] h-7 w-7 animate-pulse'/>
-                    <p>{pageInfo.phoneNumber}</p>
+                    <a href={`tel:${profile.phoneNumber.replace(/[^+\d]/g, '')}`}>{profile.phoneNumber}</a>
                 </div>
                 <div className='flex items-center space-x-5 justify-center'>
                     <EnvelopeIcon className='text-[#F7AB0A] h-7 w-7 animate-pulse'/>
-                    <p>{pageInfo.email}</p>
+                    <a href={`mailto:${profile.email}`}>{profile.email}</a>
                 </div>
                 <div className='flex items-center space-x-5 justify-center'>
                     <MapPinIcon className='text-[#F7AB0A] h-7 w-7 animate-pulse'/>
-                    <p>{pageInfo.address}</p>
+                    <p>{profile.location}</p>
                 </div>
             </div>
         

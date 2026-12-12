@@ -1,6 +1,6 @@
 import React from 'react'
 import {motion} from 'framer-motion'
-import { urlFor } from '../../sanity'
+import { formatMonth } from '../../lib/content'
 
 function EducationCard({education}) {
 
@@ -9,7 +9,7 @@ function EducationCard({education}) {
      w-[90vw] md:w-[46vw] snap-center bg-[#292929] p-10 hover:opacity-100
      opacity-40 cursor-pointer transition-opacity duration-200 overflow-x-hidden overflow-y-scroll
      h-[71vh]'>
-        <motion.img src={urlFor(education?.orgImage).url()}className='w-32 h-32 rounded-full xl:w-[175px]
+        <motion.img src={education.logo}className='w-32 h-32 rounded-full xl:w-[175px]
          xl:h-[175px] object-cover object-center' alt=""
          initial={{
             y:-100,
@@ -29,7 +29,7 @@ function EducationCard({education}) {
             <h4 className='text-xl font-light'>{education.organization}</h4>
             <p className='font-bold text-lg mt-1'>{education.city}, {education.state}, {education.country}</p>
             <p className='uppercase py-5 text-gray-300'>
-                {new Date(education.dateStarted).toDateString()} - {education.isCurrentlyAttending ? <>Present</> : new Date(education.dateEnded).toDateString()}
+                {formatMonth(education.start)} - {formatMonth(education.end)}
             </p>
             <p className='text-lg font-semibold text-gray-300'>
                 {education.level}         

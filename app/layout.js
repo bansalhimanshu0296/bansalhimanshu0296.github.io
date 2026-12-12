@@ -15,8 +15,8 @@ export const metadata = {
   title,
   description,
   alternates: { canonical: '/' },
-  openGraph: { title, description, url: '/', siteName: `${profile.name}'s portfolio`, type: 'profile', locale: 'en_US' },
-  twitter: { card: 'summary_large_image', title, description },
+  openGraph: { title, description, url: '/', siteName: `${profile.name}'s portfolio`, type: 'profile', locale: 'en_US', images: [{ url: '/og.jpg', width: 1200, height: 630, alt: `${profile.name}, ${profile.role}` }] },
+  twitter: { card: 'summary_large_image', title, description, images: ['/og.jpg'] },
 }
 
 export const viewport = {

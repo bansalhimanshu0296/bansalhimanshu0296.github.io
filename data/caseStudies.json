@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "bank-integrations",
+    "kicker": "Fintech · Trilogy NextGen",
+    "title": "Payments and identity checks for a bank's fund-management workflows",
+    "client": "First National Bank",
+    "role": "Full-stack lead and system designer",
+    "problem": "First National Bank needed secure transaction and fund-management workflows, connected to outside providers for payments, bank-account linking and identity verification, and built to meet banking compliance needs.",
+    "flow": ["React micro-frontends", "Spring Boot REST APIs", "Plaid · Authorize.net · Alloy · Prove"],
+    "flowNote": "Partner calls are wrapped in retries and circuit breakers.",
+    "did": [
+      "Architected the transaction and fund-management workflows and gathered requirements directly from the bank's business stakeholders on daily calls.",
+      "Integrated Plaid (including its webhooks), Authorize.net, Alloy and Prove for fund management, payments and identity verification.",
+      "Resolved timeouts on the partner calls with retry mechanisms and circuit breakers.",
+      "Designed a micro-frontend architecture with Webpack Module Federation, built from Figma designs, and defined the API contracts with the Spring Boot services.",
+      "Implemented OpenID Connect authentication."
+    ],
+    "results": [
+      { "value": "6 weeks", "label": "to production-ready partner integrations" },
+      { "value": "-40%", "label": "code duplication via a shared component library" },
+      { "value": "30% → 75%", "label": "test coverage" }
+    ],
+    "stack": ["Java", "Spring Boot", "React", "TypeScript", "SQL Server", "Webpack", "Jest"]
+  },
+  {
+    "slug": "wis",
+    "kicker": "Logistics · Trilogy NextGen",
+    "title": "WIS: an order management system on AWS, designed from a blank page",
+    "client": "Etiwanda Logistics",
+    "role": "Architect and full-stack developer",
+    "problem": "Etiwanda Logistics wanted to replace their existing system for orders, inventory and fulfillment. There was no ready-made spec, only a broadly defined problem.",
+    "flow": ["Scope with the client", "PostgreSQL data model", "Spring Boot APIs + React UI on AWS"],
+    "flowNote": "Migration from the client's existing system is in progress.",
+    "did": [
+      "Worked out the scope directly with the client, then designed the PostgreSQL data model.",
+      "Architected and built the system on AWS: EC2, RDS, ALB, S3 and CloudFront.",
+      "Covered order management, inventory (stock levels) and fulfillment (pick, pack and ship).",
+      "Integrated WIS with the client's other logistics systems and implemented OpenID Connect authentication.",
+      "Leading the migration from the client's existing system onto WIS."
+    ],
+    "results": [
+      { "value": "50,000+", "label": "open orders managed" },
+      { "value": "End to end", "label": "orders, inventory and fulfillment in one system" }
+    ],
+    "stack": ["Java", "Spring Boot", "React", "TypeScript", "PostgreSQL", "AWS"]
+  }
+]

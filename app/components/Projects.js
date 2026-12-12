@@ -1,73 +1,50 @@
-import React from 'react'
-import {motion} from 'framer-motion'
-import { projects, iconFor } from '../../lib/content'
-import Link from 'next/link'
+import { ArrowUpRightIcon } from '@heroicons/react/20/solid'
+import { projects } from '../../lib/content'
 
-function Projects() {
+export default function Projects() {
+  const featured = projects.filter((p) => p.group === 'featured')
+  const coursework = projects.filter((p) => p.group === 'coursework')
   return (
-    <motion.div className='h-screen relative flex flex-col overflow-hidden text-left md:flex-row
-     max-w-full justify-evenly mx-auto items-center z-0'
-     initial={{
-        opacity: 0
-     }}
-     whileInView={{
-        opacity: 1
-     }}
-     transition={{
-        duration: 1.5
-     }} 
-     >
-        <h3 className='absolute top-24 uppercase tracking-[20px] text-gray-500 text-2xl'>Projects</h3>
-        <div 
-         className={projects.length !== 0 ? 'relative w-full flex overflow-x-scroll overflow-y-hidden snap-x snap-mandatory z-20 scrollbar-thin scrollbar-track-gray-400/20 scrollbar-thumb-[#F7AB0A]/80 top-16' : 
-         'w-full flex space-x-5 overflow-x-scroll p-10 snap-x snap-mandatory md:mt-32 mt-12 items-center justify-center'}>
-            {projects.length === 0 && (
-              <div className="animate-spin inline-block w-32 h-32 border-[3px] border-current border-t-transparent text-[#F7AB0A] rounded-full dark:text-[#F7AB0A]" role="status" aria-label="loading">
-              <span className="sr-only">Loading...</span>
-            </div>
-            )}
-            {projects.length !== 0 && projects.map((project,i)=>
-            <div className='w-screen flex-shrink-0 snap-center flex flex-col space-y-5
-            items-center justify-center p-20 md:p-44 h-screen'
-            key={i}>
-                <motion.img src={project.image}
-                 alt={project.title}
-                 initial={{
-                    y:-300,
-                    opacity: 0
-                 }}
-                 transition={{
-                    duration: 1.2
-                 }}
-                 whileInView={{
-                    y: 0,
-                    opacity: 1
-                 }}
-                 viewport={{
-                    once: true
-                 }}
-                 className='w-[35vw]'
-                />
-                 <div className='space-y-10 px-0 md:px-10 max-w-6xl'>
-                    <h4 className='md:text-3xl font-semibold text-center text-xl'>
-                        <Link href={project.link} target="_blank" className='underline decoration-[#F7AB0A]/50'>Project {i+1} of {projects.length}:</Link>
-                        {" "}
-                        {project.title}
-                    </h4>
-                    <div className='flex items-center space-x-2 justify-center flex-wrap'>
-                        {project.technologies.filter(iconFor).map(technology =>(
-                              <img key={technology} src={iconFor(technology)} alt={technology} title={technology} className='h-10 w-10 object-contain'/>
-                        ))}
-                    </div>
-                    <p className='text-md md:text-lg text-center md:text-left h-48 overflow-y-scroll scrollbar-none'>{project.summary}</p>
-                 </div>
-            </div>)}
-
-
+    <section id="projects" className="section">
+      <div className="container-page">
+        <p className="eyebrow">Projects</p>
+        <h2 className="h2">Things I&apos;ve built on my own time</h2>
+        <div className="mt-10 grid gap-5 sm:grid-cols-2">
+          {featured.map((p) => (
+            <a key={p.title} href={p.link} target="_blank" rel="noreferrer" className="card group flex flex-col overflow-hidden transition hover:-translate-y-0.5 hover:shadow-lg dark:hover:border-zinc-700">
+              <div className="aspect-[16/9] overflow-hidden bg-zinc-100 dark:bg-zinc-800">
+                <img src={p.image} alt="" className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" />
+              </div>
+              <div className="flex flex-1 flex-col p-5">
+                <h3 className="flex items-center gap-1 font-semibold text-zinc-900 dark:text-zinc-50">
+                  {p.title}
+                  <ArrowUpRightIcon className="h-4 w-4 text-zinc-400 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-amber-500" />
+                </h3>
+                <p className="mt-2 flex-1 text-sm leading-relaxed">{p.summary}</p>
+                <div className="mt-4 flex flex-wrap gap-1.5">
+                  {p.technologies.map((t) => <span key={t} className="chip !py-0.5">{t}</span>)}
+                </div>
+              </div>
+            </a>
+          ))}
         </div>
-        <div className='w-full absolute top-[30%] bg-[#F7AB0A]/10 left-0 h-[380px] -skew-y-12'/>
-    </motion.div>
+
+        <h3 className="mt-14 font-semibold text-zinc-900 dark:text-zinc-50">Graduate coursework</h3>
+        <p className="text-sm text-zinc-500">AI and machine learning assignments from my MS at Indiana University, written in Python.</p>
+        <ul className="mt-5 grid gap-x-8 sm:grid-cols-2">
+          {coursework.map((p) => (
+            <li key={p.title} className="border-b border-zinc-200 dark:border-zinc-800">
+              <a href={p.link} target="_blank" rel="noreferrer" className="group flex items-start justify-between gap-4 py-3">
+                <span>
+                  <span className="block text-sm font-medium text-zinc-900 group-hover:text-amber-600 dark:text-zinc-100 dark:group-hover:text-amber-400">{p.title}</span>
+                  <span className="block text-xs leading-relaxed text-zinc-500">{p.summary}</span>
+                </span>
+                <ArrowUpRightIcon className="mt-0.5 h-4 w-4 shrink-0 text-zinc-400 group-hover:text-amber-500" />
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
   )
 }
-
-export default Projects

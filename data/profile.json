@@ -18,5 +18,17 @@
     "Before that I built a booking platform at Anagh Technologies, was the sole developer of a memory experiment for Indiana University's Cognitive Science and AI Lab, built industrial monitoring tools for Siemens as an intern, and spent nearly four years at Capgemini Engineering building telecom network services for European clients.",
     "I hold an MS in Computer Science from Indiana University Bloomington, where I was also a teaching assistant for four graduate courses: Applied Machine Learning, Data Mining, Elements of AI and Applied Algorithms.",
     "The work I enjoy most starts with a conversation with the client: working out what they actually need, then designing the system from there. I'm growing toward a tech lead and architect role that combines system design with AI and LLM skills. If you're building something in fintech, e-commerce or logistics, I'd like to hear about it."
+  ],
+  "headline": "I build payment, identity and logistics systems end to end.",
+  "intro": "Full-stack software engineer with 6+ years building Java and Spring Boot services and React/TypeScript front ends on AWS for fintech, logistics and telecom. Currently full-stack lead at Trilogy NextGen.",
+  "currently": {
+    "title": "Software Developer (Full-Stack Lead)",
+    "organization": "Trilogy NextGen"
+  },
+  "now": [
+    "Leading full-stack delivery at Trilogy NextGen and mentoring 10 engineers",
+    "Migrating Etiwanda Logistics off their existing system onto WIS",
+    "Using Claude Code daily for code reviews and documentation",
+    "Building my AI and LLM engineering skills on the way to a tech lead and architect role"
   ]
 }

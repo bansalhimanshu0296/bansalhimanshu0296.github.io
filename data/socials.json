@@ -1,6 +1,10 @@
 [
-  { "title": "LinkedIn", "url": "https://www.linkedin.com/in/hhimansh/" },
-  { "title": "GitHub", "url": "https://github.com/bansalhimanshu0296" },
-  { "title": "Instagram", "url": "https://www.instagram.com/__himanshu__1996/" },
-  { "title": "Facebook", "url": "https://www.facebook.com/b.himanshu29" }
+  {
+    "title": "LinkedIn",
+    "url": "https://www.linkedin.com/in/hhimansh/"
+  },
+  {
+    "title": "GitHub",
+    "url": "https://github.com/bansalhimanshu0296"
+  }
 ]

@@ -1,0 +1,8 @@
+[
+  { "value": "6+", "label": "years building production software" },
+  { "value": "50,000+", "label": "open orders managed by WIS, the AWS system I architected" },
+  { "value": "6 weeks", "label": "to ship Plaid, Authorize.net, Alloy and Prove integrations" },
+  { "value": "10", "label": "engineers mentored as full-stack lead" },
+  { "value": "30% → 75%", "label": "test coverage after standardizing our React components" },
+  { "value": "40 → 90", "label": "story points per sprint" }
+]

@@ -3,91 +3,148 @@
     "title": "Chat Application with Translator",
     "image": "/images/projects/chat-application-with-translator.png",
     "link": "https://chat-translator.vercel.app",
-    "technologies": ["NextJS", "React", "Firebase", "Rest API", "TailWindCSS", "JavaScript"],
-    "summary": "Next.js SaaS chat app with built-in automatic translation into 10 languages, Stripe subscription payments and Google sign-in through NextAuth."
+    "technologies": [
+      "NextJS",
+      "React",
+      "Firebase",
+      "Rest API",
+      "TailWindCSS",
+      "JavaScript"
+    ],
+    "summary": "Next.js SaaS chat app with built-in automatic translation into 10 languages, Stripe subscription payments and Google sign-in through NextAuth.",
+    "group": "featured"
   },
   {
     "title": "SmishGuard",
     "image": "/images/projects/smishguard.png",
     "link": "https://github.com/bansalhimanshu0296/SmishGuard",
-    "technologies": ["React Native", "Python", "Jupyter Notebook"],
-    "summary": "SMS-phishing detection app. Two machine learning models, a text classifier and a URL classifier with engineered URL features, are served from a Django REST backend to a React Native mobile app that flags suspicious messages."
+    "technologies": [
+      "React Native",
+      "Python",
+      "Jupyter Notebook"
+    ],
+    "summary": "SMS-phishing detection app. Two machine learning models, a text classifier and a URL classifier with engineered URL features, are served from a Django REST backend to a React Native mobile app that flags suspicious messages.",
+    "group": "featured"
   },
   {
     "title": "PartyPad",
     "image": "/images/projects/partypad.png",
     "link": "https://github.com/bansalhimanshu0296/partypad",
-    "technologies": ["React", "JavaScript", "HTML", "CSS", "Python", "SQL"],
-    "summary": "Venue-booking web app for parties, in the style of Airbnb. I built the entire React frontend: Google OAuth and email login with reCAPTCHA, venue search, booking by available dates, venue locations on Google Maps, and adding, editing and deleting venues."
+    "technologies": [
+      "React",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Python",
+      "SQL"
+    ],
+    "summary": "Venue-booking web app for parties, in the style of Airbnb. I built the entire React frontend: Google OAuth and email login with reCAPTCHA, venue search, booking by available dates, venue locations on Google Maps, and adding, editing and deleting venues.",
+    "group": "featured"
   },
   {
     "title": "Vehicle Detection & Counting",
     "image": "/images/projects/vehicle-detection-counting.png",
     "link": "https://github.com/bansalhimanshu0296/Vehicle-Detection-Counting",
-    "technologies": ["Python", "NumPy", "Jupyter Notebook"],
-    "summary": "Fine-tuned and compared three object detection models, YOLOv7, Faster R-CNN and RetinaNet, to detect and count vehicles in images. I trained the YOLOv7 model."
+    "technologies": [
+      "Python",
+      "NumPy",
+      "Jupyter Notebook"
+    ],
+    "summary": "Fine-tuned and compared three object detection models, YOLOv7, Faster R-CNN and RetinaNet, to detect and count vehicles in images. I trained the YOLOv7 model.",
+    "group": "featured"
   },
   {
     "title": "Amazon Clone",
     "image": "/images/projects/amazone-clone.png",
     "link": "https://amazon-clone-react-bhimanshu.vercel.app",
-    "technologies": ["React", "Firebase", "JavaScript", "HTML", "CSS"],
-    "summary": "Amazon-style shopping app built with React and Firebase, with Stripe payments at checkout."
+    "technologies": [
+      "React",
+      "Firebase",
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "summary": "Amazon-style shopping app built with React and Firebase, with Stripe payments at checkout.",
+    "group": "featured"
   },
   {
     "title": "Spam Classifier",
     "image": "/images/projects/spam-classifier.png",
     "link": "https://github.com/bansalhimanshu0296/Spam-Classifier",
-    "technologies": ["Python"],
-    "summary": "Naive Bayes spam classifier written from scratch in Python, with training and testing code, reaching 83% accuracy."
+    "technologies": [
+      "Python"
+    ],
+    "summary": "Naive Bayes spam classifier written from scratch in Python, with training and testing code, reaching 83% accuracy.",
+    "group": "coursework"
   },
   {
     "title": "POS Tagger",
     "image": "/images/projects/pos-tagger.png",
     "link": "https://github.com/bansalhimanshu0296/POS-Tagging",
-    "technologies": ["Python"],
-    "summary": "Part-of-speech tagger in Python using a Hidden Markov Model and Viterbi decoding."
+    "technologies": [
+      "Python"
+    ],
+    "summary": "Part-of-speech tagger in Python using a Hidden Markov Model and Viterbi decoding.",
+    "group": "coursework"
   },
   {
     "title": "OCR",
     "image": "/images/projects/ocr-code.png",
     "link": "https://github.com/bansalhimanshu0296/OCR",
-    "technologies": ["Python"],
-    "summary": "Optical character recognition in Python that converts text in an image into machine-readable text using a Hidden Markov Model."
+    "technologies": [
+      "Python"
+    ],
+    "summary": "Optical character recognition in Python that converts text in an image into machine-readable text using a Hidden Markov Model.",
+    "group": "coursework"
   },
   {
     "title": "Layer Detector",
     "image": "/images/projects/layer-detector.png",
     "link": "https://github.com/bansalhimanshu0296/Layer-Detector",
-    "technologies": ["Python"],
-    "summary": "Finds the air-ice and ice-rock boundaries in sonar images using the Viterbi algorithm."
+    "technologies": [
+      "Python"
+    ],
+    "summary": "Finds the air-ice and ice-rock boundaries in sonar images using the Viterbi algorithm.",
+    "group": "coursework"
   },
   {
     "title": "Tetris AI",
     "image": "/images/projects/tetris-ai.png",
     "link": "https://github.com/bansalhimanshu0296/Tetris-AI",
-    "technologies": ["Python"],
-    "summary": "Teaches the computer to play Tetris by evolving its move strategy with a genetic algorithm."
+    "technologies": [
+      "Python"
+    ],
+    "summary": "Teaches the computer to play Tetris by evolving its move strategy with a genetic algorithm.",
+    "group": "coursework"
   },
   {
     "title": "Checkers Game AI",
     "image": "/images/projects/checker-game-ai.png",
     "link": "https://github.com/bansalhimanshu0296/Pokemon-Checkers-AI",
-    "technologies": ["Python"],
-    "summary": "Finds the best next move for a checkers board using the minimax algorithm."
+    "technologies": [
+      "Python"
+    ],
+    "summary": "Finds the best next move for a checkers board using the minimax algorithm.",
+    "group": "coursework"
   },
   {
     "title": "N-Queen AI",
     "image": "/images/projects/n-queen-ai.png",
     "link": "https://github.com/bansalhimanshu0296/Hide-and-Seek-AI",
-    "technologies": ["Python"],
-    "summary": "Solves a modified N-Queens problem, with obstacles on the board, using search."
+    "technologies": [
+      "Python"
+    ],
+    "summary": "Solves a modified N-Queens problem, with obstacles on the board, using search.",
+    "group": "coursework"
   },
   {
     "title": "Maze Game AI",
     "image": "/images/projects/maze-game-ai.png",
     "link": "https://github.com/bansalhimanshu0296/Maze-Game-AI",
-    "technologies": ["Python"],
-    "summary": "Uses A* search to find the shortest path from any position in a maze to its exit."
+    "technologies": [
+      "Python"
+    ],
+    "summary": "Uses A* search to find the shortest path from any position in a maze to its exit.",
+    "group": "coursework"
   }
 ]

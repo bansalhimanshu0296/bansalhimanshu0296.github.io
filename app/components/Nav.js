@@ -36,7 +36,7 @@ export default function Nav() {
     <header className={`sticky top-0 z-40 transition-colors ${scrolled ? 'border-b border-zinc-200/80 bg-zinc-50/80 backdrop-blur dark:border-zinc-800/80 dark:bg-zinc-950/80' : 'border-b border-transparent'}`}>
       <nav className="container-page flex h-16 items-center justify-between">
         <a href="#top" className="font-mono text-sm font-semibold tracking-tight text-zinc-900 dark:text-zinc-50">
-          himanshu<span className="text-amber-500">.</span>
+          himanshu<span className="text-accent-500">.</span>
         </a>
         <div className="hidden items-center gap-6 md:flex">
           {links.map(([label, href]) => (
@@ -60,7 +60,7 @@ export default function Nav() {
           {links.map(([label, href]) => (
             <a key={href} href={href} onClick={() => setOpen(false)} className="rounded-lg px-2 py-2 text-sm text-zinc-700 hover:bg-zinc-200/60 dark:text-zinc-300 dark:hover:bg-zinc-800">{label}</a>
           ))}
-          <a href={profile.resume} target="_blank" rel="noreferrer" className="rounded-lg px-2 py-2 text-sm font-medium text-amber-600 dark:text-amber-400">Download resume</a>
+          <a href={profile.resume} target="_blank" rel="noreferrer" className="rounded-lg px-2 py-2 text-sm font-medium text-accent-600 dark:text-accent-400">Download resume</a>
         </div>
       )}
     </header>

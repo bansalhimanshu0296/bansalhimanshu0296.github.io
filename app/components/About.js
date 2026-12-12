@@ -16,7 +16,7 @@ export default function About() {
           <p className="eyebrow">Now</p>
           <ul className="mt-4 space-y-3 text-sm">
             {profile.now.map((item) => (
-              <li key={item} className="flex gap-3"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-amber-500" />{item}</li>
+              <li key={item} className="flex gap-3"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent-500" />{item}</li>
             ))}
           </ul>
         </aside>

@@ -19,7 +19,7 @@ export default function CaseStudies() {
                   {c.flow.map((step, i) => (
                     <span key={step} className="flex items-center gap-2">
                       <span className="rounded-lg border border-zinc-200 bg-zinc-50 px-3 py-2 font-mono text-xs text-zinc-800 dark:border-zinc-700 dark:bg-zinc-800/70 dark:text-zinc-200">{step}</span>
-                      {i < c.flow.length - 1 && <ArrowRightIcon className="h-4 w-4 text-amber-500" />}
+                      {i < c.flow.length - 1 && <ArrowRightIcon className="h-4 w-4 text-accent-500" />}
                     </span>
                   ))}
                 </div>
@@ -39,7 +39,7 @@ export default function CaseStudies() {
                 </div>
                 <div className="space-y-3">
                   {c.results.map((r) => (
-                    <div key={r.label} className="rounded-xl bg-amber-50 p-4 dark:bg-amber-400/10">
+                    <div key={r.label} className="rounded-xl bg-accent-50 p-4 dark:bg-accent-400/10">
                       <p className="text-2xl font-semibold tracking-tight text-zinc-900 dark:text-zinc-50">{r.value}</p>
                       <p className="mt-1 text-xs text-zinc-600 dark:text-zinc-400">{r.label}</p>
                     </div>

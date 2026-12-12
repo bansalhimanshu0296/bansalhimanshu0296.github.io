@@ -1,4 +1,9 @@
 /** @type {import('tailwindcss').Config} */
+const colors = require('tailwindcss/colors')
+
+// Site accent color: change this one line (e.g. colors.amber, colors.teal, colors.violet).
+const accent = colors.indigo
+
 module.exports = {
   darkMode: 'class',
   content: [
@@ -8,6 +13,7 @@ module.exports = {
   ],
   theme: {
     extend: {
+      colors: { accent },
       fontFamily: {
         sans: ['var(--font-sans)', 'system-ui', 'sans-serif'],
         mono: ['var(--font-mono)', 'ui-monospace', 'monospace'],

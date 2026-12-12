@@ -11,7 +11,7 @@ function Role({ job, first }) {
   const hidden = job.points.length - VISIBLE
   return (
     <li className="relative pl-8 sm:pl-10">
-      <span className={`absolute left-0 top-1.5 h-3 w-3 rounded-full border-2 ${first ? 'border-amber-500 bg-amber-500' : 'border-zinc-300 bg-zinc-50 dark:border-zinc-600 dark:bg-zinc-950'}`} />
+      <span className={`absolute left-0 top-1.5 h-3 w-3 rounded-full border-2 ${first ? 'border-accent-500 bg-accent-500' : 'border-zinc-300 bg-zinc-50 dark:border-zinc-600 dark:bg-zinc-950'}`} />
       <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between">
         <h3 className="font-semibold text-zinc-900 dark:text-zinc-50">
           {job.jobTitle} <span className="font-normal text-zinc-500 dark:text-zinc-400">· {job.organization}</span>
@@ -23,7 +23,7 @@ function Role({ job, first }) {
         {points.map((pt) => <li key={pt} className="flex gap-3"><span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-zinc-400" />{pt}</li>)}
       </ul>
       {hidden > 0 && (
-        <button onClick={() => setOpen(!open)} className="mt-2 inline-flex items-center gap-1 text-xs font-medium text-amber-700 hover:text-amber-600 dark:text-amber-400 dark:hover:text-amber-300">
+        <button onClick={() => setOpen(!open)} className="mt-2 inline-flex items-center gap-1 text-xs font-medium text-accent-700 hover:text-accent-600 dark:text-accent-400 dark:hover:text-accent-300">
           {open ? 'Show less' : `Show ${hidden} more`}
           <ChevronDownIcon className={`h-4 w-4 transition ${open ? 'rotate-180' : ''}`} />
         </button>

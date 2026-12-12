@@ -33,7 +33,7 @@ export default function Hero() {
           </div>
         </div>
         <div className="relative shrink-0 self-start md:self-auto">
-          <div className="absolute -inset-3 rounded-full bg-gradient-to-tr from-amber-400/40 to-transparent blur-2xl" />
+          <div className="absolute -inset-3 rounded-full bg-gradient-to-tr from-accent-400/40 to-transparent blur-2xl" />
           <img src={profile.heroImage} alt={profile.name} className="relative h-36 w-36 rounded-full border-4 border-white object-cover shadow-xl sm:h-52 sm:w-52 dark:border-zinc-900" />
         </div>
       </div>

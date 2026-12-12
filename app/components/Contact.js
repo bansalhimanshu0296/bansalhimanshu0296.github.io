@@ -7,7 +7,7 @@ export default function Contact() {
     <section id="contact" className="section">
       <div className="container-page">
         <div className="card relative overflow-hidden p-8 sm:p-12">
-          <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-amber-400/20 blur-3xl" />
+          <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-accent-400/20 blur-3xl" />
           <p className="eyebrow">Contact</p>
           <h2 className="h2 max-w-xl">Have a role or a project in mind? Let&apos;s talk.</h2>
           <p className="mt-4 max-w-xl">The quickest way to reach me is email. I usually reply within a day.</p>

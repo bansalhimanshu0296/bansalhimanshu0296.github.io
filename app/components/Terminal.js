@@ -168,7 +168,7 @@ export default function Terminal() {
             <p><Dim>email   </Dim><a href={`mailto:${profile.email}`} className="text-accent-300 hover:underline">{profile.email}</a></p>
             <p><Dim>phone   </Dim><a href={`tel:${profile.phoneNumber.replace(/[^+\d]/g, '')}`} className="text-accent-300 hover:underline">{profile.phoneNumber}</a></p>
             {socials.map((s) => <p key={s.title}><Dim>{s.title.toLowerCase().padEnd(8)}</Dim><a href={s.url} target="_blank" rel="noreferrer" className="text-accent-300 hover:underline">{s.url.replace('https://', '')}</a></p>)}
-            <p><Dim>resume  </Dim><a href={profile.resume} target="_blank" rel="noreferrer" className="text-accent-300 hover:underline">Himanshu_Resume.pdf</a></p>
+            <p><Dim>resume  </Dim><a href={profile.resume} target="_blank" rel="noreferrer" className="text-accent-300 hover:underline">{profile.resume.slice(1)}</a></p>
           </div>
 
           <p className="mt-10">

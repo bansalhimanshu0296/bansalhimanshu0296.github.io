@@ -1,8 +1,9 @@
 import './globals.css'
-import { Inter, JetBrains_Mono } from 'next/font/google'
+import { Inter, JetBrains_Mono, Newsreader } from 'next/font/google'
 
 const sans = Inter({ subsets: ['latin'], variable: '--font-sans' })
 const mono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-mono' })
+const serif = Newsreader({ subsets: ['latin'], variable: '--font-serif', style: ['normal', 'italic'] })
 
 import { profile } from '../lib/content'
 
@@ -30,11 +31,11 @@ const themeScript = `(function(){try{var t=localStorage.getItem('theme');if(t===
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" suppressHydrationWarning className={`${sans.variable} ${mono.variable}`}>
+    <html lang="en" suppressHydrationWarning className={`${sans.variable} ${mono.variable} ${serif.variable}`}>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
-      <body className="bg-zinc-50 font-sans text-zinc-700 antialiased dark:bg-zinc-950 dark:text-zinc-300 selection:bg-accent-300/40">
+      <body className="bg-[#fbfaf7] font-sans text-zinc-700 antialiased dark:bg-zinc-950 dark:text-zinc-300 selection:bg-accent-300/40">
         {children}
       </body>
     </html>

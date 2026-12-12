@@ -25,7 +25,7 @@ export default function CaseStudies() {
                 </div>
                 <p className="mt-3 text-xs text-zinc-500">{c.flowNote}</p>
               </div>
-              <div className="grid gap-8 p-6 sm:p-8 md:grid-cols-[1fr_16rem]">
+              <div className="grid gap-8 p-6 sm:p-8 xl:grid-cols-[1fr_14rem]">
                 <div>
                   <h4 className="text-sm font-semibold text-zinc-900 dark:text-zinc-100">What I did</h4>
                   <ul className="mt-3 space-y-2.5 text-sm leading-relaxed">

@@ -3,7 +3,7 @@ import { profile } from '../../lib/content'
 export default function About() {
   return (
     <section id="about" className="section">
-      <div className="container-page grid gap-12 md:grid-cols-[1fr_20rem]">
+      <div className="container-page grid gap-12 xl:grid-cols-[1fr_16rem]">
         <div>
           <p className="eyebrow">About</p>
           <h2 className="h2">A little background</h2>

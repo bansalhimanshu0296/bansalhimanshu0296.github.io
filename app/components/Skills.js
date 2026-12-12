@@ -1,4 +1,4 @@
-import { skills, iconFor } from '../../lib/content'
+import { skills, iconFor, iconClass } from '../../lib/content'
 
 const LEVELS = [
   ['Core', 'What I use every day'],
@@ -22,7 +22,7 @@ export default function Skills() {
               <div className="flex flex-wrap gap-2">
                 {skills.filter((s) => s.level === level).map((s) => (
                   <span key={s.title} className={`chip ${level === 'Core' ? '!px-3 !py-1.5 !text-sm' : ''}`}>
-                    {iconFor(s.title) && <img src={iconFor(s.title)} alt="" className={`${level === 'Core' ? 'h-5 w-5' : 'h-4 w-4'} object-contain`} />}
+                    {iconFor(s.title) && <img src={iconFor(s.title)} alt="" className={`${level === 'Core' ? 'h-5 w-5' : 'h-4 w-4'} object-contain ${iconClass(s.title)}`} />}
                     {s.title}
                   </span>
                 ))}

@@ -4,9 +4,25 @@ import { Inter, JetBrains_Mono } from 'next/font/google'
 const sans = Inter({ subsets: ['latin'], variable: '--font-sans' })
 const mono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-mono' })
 
+import { profile } from '../lib/content'
+
+const title = `${profile.name} | ${profile.role}`
+const description = profile.intro
+
 export const metadata = {
-  title: 'Himanshu | Senior Software Engineer',
-  description: 'Himanshu, a full-stack software engineer in Pittsburgh with 6+ years building Java, Spring Boot, React and AWS systems for fintech, logistics and telecom.',
+  metadataBase: new URL(profile.siteUrl),
+  title,
+  description,
+  alternates: { canonical: '/' },
+  openGraph: { title, description, url: '/', siteName: `${profile.name}'s portfolio`, type: 'profile', locale: 'en_US' },
+  twitter: { card: 'summary_large_image', title, description },
+}
+
+export const viewport = {
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: '#fafafa' },
+    { media: '(prefers-color-scheme: dark)', color: '#09090b' },
+  ],
 }
 
 // Set the theme before paint so there is no light/dark flash.

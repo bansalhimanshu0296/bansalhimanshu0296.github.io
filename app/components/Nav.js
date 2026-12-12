@@ -1,5 +1,19 @@
 'use client'
-import { useEffect, useState } from 'react'
+import { useState, useSyncExternalStore } from 'react'
+
+// Read the theme class and scroll position as external stores, so the
+// header stays in sync without setting state inside an effect.
+const subscribeTheme = (cb) => {
+  const o = new MutationObserver(cb)
+  o.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] })
+  return () => o.disconnect()
+}
+const isDark = () => document.documentElement.classList.contains('dark')
+const subscribeScroll = (cb) => {
+  window.addEventListener('scroll', cb, { passive: true })
+  return () => window.removeEventListener('scroll', cb)
+}
+const isScrolled = () => window.scrollY > 8
 import { SunIcon, MoonIcon, Bars3Icon, XMarkIcon, ArrowDownTrayIcon } from '@heroicons/react/24/outline'
 import { profile } from '../../lib/content'
 
@@ -13,21 +27,12 @@ const links = [
 ]
 
 export default function Nav() {
-  const [dark, setDark] = useState(false)
+  const dark = useSyncExternalStore(subscribeTheme, isDark, () => false)
+  const scrolled = useSyncExternalStore(subscribeScroll, isScrolled, () => false)
   const [open, setOpen] = useState(false)
-  const [scrolled, setScrolled] = useState(false)
-
-  useEffect(() => {
-    setDark(document.documentElement.classList.contains('dark'))
-    const onScroll = () => setScrolled(window.scrollY > 8)
-    onScroll()
-    window.addEventListener('scroll', onScroll, { passive: true })
-    return () => window.removeEventListener('scroll', onScroll)
-  }, [])
 
   const toggle = () => {
     const next = !dark
-    setDark(next)
     document.documentElement.classList.toggle('dark', next)
     try { localStorage.setItem('theme', next ? 'dark' : 'light') } catch (e) {}
   }

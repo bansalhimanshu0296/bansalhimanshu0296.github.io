@@ -1,5 +1,5 @@
 import { ArrowRightIcon } from '@heroicons/react/20/solid'
-import { caseStudies, iconFor } from '../../lib/content'
+import { caseStudies, iconFor, iconClass } from '../../lib/content'
 
 export default function CaseStudies() {
   return (
@@ -15,11 +15,11 @@ export default function CaseStudies() {
                 <h3 className="mt-2 text-xl font-semibold tracking-tight text-zinc-900 sm:text-2xl dark:text-zinc-50">{c.title}</h3>
                 <p className="mt-2 text-sm text-zinc-500 dark:text-zinc-400">Client: {c.client} · My role: {c.role}</p>
                 <p className="mt-5 max-w-3xl leading-relaxed">{c.problem}</p>
-                <div className="mt-6 flex flex-wrap items-center gap-2">
+                <div className="mt-6 flex flex-col items-start gap-2 sm:flex-row sm:flex-wrap sm:items-center">
                   {c.flow.map((step, i) => (
-                    <span key={step} className="flex items-center gap-2">
+                    <span key={step} className="flex flex-col items-start gap-2 sm:flex-row sm:items-center">
                       <span className="rounded-lg border border-zinc-200 bg-zinc-50 px-3 py-2 font-mono text-xs text-zinc-800 dark:border-zinc-700 dark:bg-zinc-800/70 dark:text-zinc-200">{step}</span>
-                      {i < c.flow.length - 1 && <ArrowRightIcon className="h-4 w-4 text-accent-500" />}
+                      {i < c.flow.length - 1 && <ArrowRightIcon className="ml-4 h-4 w-4 rotate-90 text-accent-500 sm:ml-0 sm:rotate-0" />}
                     </span>
                   ))}
                 </div>
@@ -33,7 +33,7 @@ export default function CaseStudies() {
                   </ul>
                   <div className="mt-6 flex flex-wrap gap-2">
                     {c.stack.map((t) => (
-                      <span key={t} className="chip">{iconFor(t) && <img src={iconFor(t)} alt="" className="h-3.5 w-3.5 object-contain" />}{t}</span>
+                      <span key={t} className="chip">{iconFor(t) && <img src={iconFor(t)} alt="" className={`h-3.5 w-3.5 object-contain ${iconClass(t)}`} />}{t}</span>
                     ))}
                   </div>
                 </div>

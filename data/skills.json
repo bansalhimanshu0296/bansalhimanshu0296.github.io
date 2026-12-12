@@ -1,47 +1,170 @@
 {
-  "_comment": "skills: shown in the Skills grid in this order. level is Core, Proficient or Familiar. icons: every technology name used anywhere on the site, mapped to its image.",
+  "_comment": "skills: shown in the Skills grid in this order. level is Core, Proficient or Familiar. icons: every technology name used anywhere on the site, mapped to its image. darkIcons: logos that are black, inverted in dark mode so they stay visible.",
   "skills": [
-    { "title": "Java", "level": "Core" },
-    { "title": "Spring Boot", "level": "Core" },
-    { "title": "React", "level": "Core" },
-    { "title": "TypeScript", "level": "Core" },
-    { "title": "JavaScript", "level": "Core" },
-    { "title": "AWS", "level": "Core" },
-    { "title": "Rest API", "level": "Core" },
-    { "title": "SQL", "level": "Core" },
-    { "title": "PostgreSQL", "level": "Proficient" },
-    { "title": "SQL Server", "level": "Proficient" },
-    { "title": "MySQL", "level": "Proficient" },
-    { "title": "NodeJs", "level": "Proficient" },
-    { "title": "NextJS", "level": "Proficient" },
-    { "title": "Redux", "level": "Proficient" },
-    { "title": "HTML", "level": "Proficient" },
-    { "title": "CSS", "level": "Proficient" },
-    { "title": "Docker", "level": "Proficient" },
-    { "title": "Jenkins", "level": "Proficient" },
-    { "title": "GitLab", "level": "Proficient" },
-    { "title": "GitHub Actions", "level": "Proficient" },
-    { "title": "Junit", "level": "Proficient" },
-    { "title": "Jest", "level": "Proficient" },
-    { "title": "Maven", "level": "Proficient" },
-    { "title": "Swagger", "level": "Proficient" },
-    { "title": "Postman", "level": "Proficient" },
-    { "title": "Git", "level": "Proficient" },
-    { "title": "Python", "level": "Proficient" },
-    { "title": "Webpack", "level": "Familiar" },
-    { "title": "D3.js", "level": "Familiar" },
-    { "title": "Oracle", "level": "Familiar" },
-    { "title": "MongoDB", "level": "Familiar" },
-    { "title": "ElasticSearch", "level": "Familiar" },
-    { "title": "TailWindCSS", "level": "Familiar" },
-    { "title": "BootStrap", "level": "Familiar" },
-    { "title": "Firebase", "level": "Familiar" },
-    { "title": "React Native", "level": "Familiar" },
-    { "title": "NumPy", "level": "Familiar" },
-    { "title": "Jupyter Notebook", "level": "Familiar" },
-    { "title": "Jira", "level": "Familiar" },
-    { "title": "IntelliJ", "level": "Familiar" },
-    { "title": "Visual Studio Code", "level": "Familiar" }
+    {
+      "title": "Java",
+      "level": "Core"
+    },
+    {
+      "title": "Spring Boot",
+      "level": "Core"
+    },
+    {
+      "title": "React",
+      "level": "Core"
+    },
+    {
+      "title": "TypeScript",
+      "level": "Core"
+    },
+    {
+      "title": "JavaScript",
+      "level": "Core"
+    },
+    {
+      "title": "AWS",
+      "level": "Core"
+    },
+    {
+      "title": "Rest API",
+      "level": "Core"
+    },
+    {
+      "title": "SQL",
+      "level": "Core"
+    },
+    {
+      "title": "PostgreSQL",
+      "level": "Proficient"
+    },
+    {
+      "title": "SQL Server",
+      "level": "Proficient"
+    },
+    {
+      "title": "MySQL",
+      "level": "Proficient"
+    },
+    {
+      "title": "NodeJs",
+      "level": "Proficient"
+    },
+    {
+      "title": "NextJS",
+      "level": "Proficient"
+    },
+    {
+      "title": "Redux",
+      "level": "Proficient"
+    },
+    {
+      "title": "HTML",
+      "level": "Proficient"
+    },
+    {
+      "title": "CSS",
+      "level": "Proficient"
+    },
+    {
+      "title": "Docker",
+      "level": "Proficient"
+    },
+    {
+      "title": "Jenkins",
+      "level": "Proficient"
+    },
+    {
+      "title": "GitLab",
+      "level": "Proficient"
+    },
+    {
+      "title": "GitHub Actions",
+      "level": "Proficient"
+    },
+    {
+      "title": "Junit",
+      "level": "Proficient"
+    },
+    {
+      "title": "Jest",
+      "level": "Proficient"
+    },
+    {
+      "title": "Maven",
+      "level": "Proficient"
+    },
+    {
+      "title": "Swagger",
+      "level": "Proficient"
+    },
+    {
+      "title": "Postman",
+      "level": "Proficient"
+    },
+    {
+      "title": "Git",
+      "level": "Proficient"
+    },
+    {
+      "title": "Python",
+      "level": "Proficient"
+    },
+    {
+      "title": "Webpack",
+      "level": "Familiar"
+    },
+    {
+      "title": "D3.js",
+      "level": "Familiar"
+    },
+    {
+      "title": "Oracle",
+      "level": "Familiar"
+    },
+    {
+      "title": "MongoDB",
+      "level": "Familiar"
+    },
+    {
+      "title": "ElasticSearch",
+      "level": "Familiar"
+    },
+    {
+      "title": "TailWindCSS",
+      "level": "Familiar"
+    },
+    {
+      "title": "BootStrap",
+      "level": "Familiar"
+    },
+    {
+      "title": "Firebase",
+      "level": "Familiar"
+    },
+    {
+      "title": "React Native",
+      "level": "Familiar"
+    },
+    {
+      "title": "NumPy",
+      "level": "Familiar"
+    },
+    {
+      "title": "Jupyter Notebook",
+      "level": "Familiar"
+    },
+    {
+      "title": "Jira",
+      "level": "Familiar"
+    },
+    {
+      "title": "IntelliJ",
+      "level": "Familiar"
+    },
+    {
+      "title": "Visual Studio Code",
+      "level": "Familiar"
+    }
   ],
   "icons": {
     "Java": "/images/tech/java.png",
@@ -87,5 +210,8 @@
     "Visual Studio Code": "/images/tech/visual-studio-code.png",
     "Eclipse": "/images/tech/eclipse.png",
     "JSpsych": "/images/tech/jspsych.jpg"
-  }
+  },
+  "darkIcons": [
+    "NextJS"
+  ]
 }

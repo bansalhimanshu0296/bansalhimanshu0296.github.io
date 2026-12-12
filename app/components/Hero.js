@@ -22,6 +22,7 @@ export default function Hero() {
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <a href={profile.resume} target="_blank" rel="noreferrer" className="btn-primary"><ArrowDownTrayIcon className="h-4 w-4" /> Resume</a>
             <a href="#contact" className="btn-ghost"><EnvelopeIcon className="h-4 w-4" /> Get in touch</a>
+            <span className="flex items-center">
             {socials.map((s) => {
               const Icon = socialIcon[s.title]
               return (
@@ -30,6 +31,7 @@ export default function Hero() {
                 </a>
               )
             })}
+            </span>
           </div>
         </div>
         <div className="relative shrink-0 self-start md:self-auto">
